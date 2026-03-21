@@ -288,7 +288,7 @@ tasks:
     deps:
        - py:package
     cmds:
-       - docker build --tag mealie:dev --file docker/Dockerfile --build-arg COMMIT={{.GIT_COMMIT}} --build-context packages=dist .
+       - docker build --tag mealie:dev --file Dockerfile --build-arg COMMIT={{.GIT_COMMIT}} --build-context packages=dist .
     vars:
       GIT_COMMIT:
         sh: git rev-parse HEAD
@@ -304,9 +304,9 @@ tasks:
     deps:
        - py:package
     cmds:
-      - docker build --tag mealie:e2e --file docker/Dockerfile --build-context packages=dist .
+      - docker build --tag mealie:e2e --file Dockerfile --build-context packages=dist .
     sources:
-      - docker/Dockerfile
+      - Dockerfile
       - dist/**
 
   e2e:start-server:

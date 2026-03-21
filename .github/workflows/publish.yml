@@ -58,7 +58,7 @@ jobs:
         uses: depot/build-push-action@v1
         with:
           project: srzjb6mhzm
-          file: ./docker/Dockerfile
+          file: ./Dockerfile
           context: .
           build-contexts: |
             packages=dist

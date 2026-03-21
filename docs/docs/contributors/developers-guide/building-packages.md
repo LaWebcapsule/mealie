@@ -31,10 +31,10 @@ To install with the latest but still compatible dependency versions, instead run
 ## Docker image
 One way to build the Docker image is to run the following command in the project root directory:
 ```sh
-docker build --tag mealie:dev --file docker/Dockerfile --build-arg COMMIT=$(git rev-parse HEAD) .
+docker build --tag mealie:dev --file Dockerfile --build-arg COMMIT=$(git rev-parse HEAD) .
 ```
 
 The Docker image can be built from the pre-built Python packages with the task command `task docker:build-from-package`. This is equivalent to:
 ```sh
-docker build --tag mealie:dev --file docker/Dockerfile --build-arg COMMIT=$(git rev-parse HEAD) --build-context packages=dist .
+docker build --tag mealie:dev --file Dockerfile --build-arg COMMIT=$(git rev-parse HEAD) --build-context packages=dist .
 ```
